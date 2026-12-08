@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "powerstones:item/yellow"
+    "layer0": "powerstones:item/yellow_stone"
   }
 }
