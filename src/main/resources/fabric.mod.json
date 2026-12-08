@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "powerstones",
+  "version": "${version}",
+  "name": "Power Stones",
+  "description": "Seven custom power stones and meteor events.",
+  "authors": ["Hussein"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.hussein.powerstones.PowerStones"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
