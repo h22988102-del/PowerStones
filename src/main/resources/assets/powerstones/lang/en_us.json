@@ -1,9 +1,9 @@
 {
-  "item.powerstones.blue": "Blue Power Stone",
-  "item.powerstones.black": "Black Power Stone",
-  "item.powerstones.green": "Green Power Stone",
-  "item.powerstones.white": "White Power Stone",
-  "item.powerstones.pink": "Pink Power Stone",
-  "item.powerstones.yellow": "Yellow Power Stone",
-  "item.powerstones.red": "Red Power Stone"
+  "item.powerstones.red_stone": "Red Power Stone",
+  "item.powerstones.blue_stone": "Blue Power Stone",
+  "item.powerstones.green_stone": "Green Power Stone",
+  "item.powerstones.yellow_stone": "Yellow Power Stone",
+  "item.powerstones.black_stone": "Black Power Stone",
+  "item.powerstones.pink_stone": "Pink Power Stone",
+  "item.powerstones.white_stone": "White Power Stone"
 }
